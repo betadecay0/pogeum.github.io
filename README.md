@@ -15,7 +15,8 @@ Java, Spring 기반 웹 시스템의 운영 관리자로서, **개발부터 서�
 | **Build / Tool** | Maven, Git, Postman |
 
 <br>
-<!-- 
+
+<!--
 ## 💼 Experience
 
 ### 회사명 비공개 · 백엔드 개발자 (2024.12 ~ 재직중)
